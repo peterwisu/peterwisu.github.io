@@ -1,5 +1,5 @@
 ---
-title: "The Hidden Evolution of Disguised Visual Context inside the VLM"
+title: "How Should Vision Enter the Language Model? A Comparative Study of Vision Integration Paradigms"
 icon: "👀"
 authors:
   - "Suharitdamrong, W."
@@ -7,9 +7,9 @@ authors:
   - "Zhu, X."
   - "Awais, M."
   - "Atito, S."
-venue: "arXiv preprint (under review)"
-year: 2026
-preprint: true
+venue: "ICLR (Main Conference)"
+year: 2027
+preprint: false
 draft: false
 arxiv: "https://arxiv.org/abs/2606.20077"
 project: "/projects/hidden-evolution"

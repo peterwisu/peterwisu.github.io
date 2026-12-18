@@ -50,18 +50,6 @@ const SOCIAL_LABEL: Record<string, string> = {
   <article class="prose">
     <h1>About me</h1>
 
-    {about.avatar && (
-      <img
-        src={about.avatar}
-        alt={about.name}
-        width="120"
-        height="120"
-        loading="lazy"
-        referrerpolicy="no-referrer"
-        style="width: 120px; height: 120px; object-fit: cover; border-radius: 50%; margin-bottom: 1.75rem;"
-      />
-    )}
-
     <Content />
 
     {about.research_interests.length > 0 && (
@@ -80,7 +68,7 @@ const SOCIAL_LABEL: Record<string, string> = {
           {news.map((n) => (
             <li style="display: flex; gap: 1rem; margin: 0.4rem 0;">
               <span class="text-comment" style="flex-shrink: 0; width: 5rem; font-size: 0.8rem;">{fmtNewsDate(n.data.date)}</span>
-              <span>{n.data.text}</span>
+              <span set:html={n.data.text} />
             </li>
           ))}
         </ul>

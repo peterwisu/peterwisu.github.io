@@ -13,6 +13,7 @@ const aboutEntry = await getEntry("about", "index");
 const about = aboutEntry?.data;
 const name = about?.name ?? "Wish (Peter) Suharitdamrong";
 const role = about?.title;
+const avatar = about?.avatar;
 
 const pageTitle = title ? `${name.split(" ")[0]} | ${title}` : name;
 
@@ -66,6 +67,20 @@ const isActive = (href: string) => path === href || path.startsWith(href + "/");
               <div class="text-xs text-comment mt-1" style="letter-spacing: 0.06em;">{role}</div>
             )}
           </a>
+
+          {avatar && (
+            <a href="/" class="block no-underline">
+              <img
+                src={avatar}
+                alt={name}
+                width="108"
+                height="108"
+                loading="eager"
+                referrerpolicy="no-referrer"
+                class="sidebar-avatar"
+              />
+            </a>
+          )}
 
           <nav class="mt-7 flex md:block gap-5 flex-wrap">
             {nav.map((item) => (

@@ -1,9 +1,9 @@
 ---
-title: "The Hidden Evolution of Disguised Visual Context inside the VLM"
+title: "How Should Vision Enter the Language Model? A Comparative Study of Vision Integration Paradigms"
 icon: "👀"
 # logo: "/projects/hidden-evolution/logo.png"
 description: "A study of how different vision integration paradigms behave in VLMs, and how each one transforms the visual representation inside the LLM."
-venue: "arXiv preprint (under review), 2026"
+venue: "ICLR 2027 (Main Conference)"
 authors:
   - { name: "Wish Suharitdamrong", url: "https://peterwisu.github.io", affiliation: "1" }
   - { name: "Tony Alex", url: "https://www.linkedin.com/in/tony-alex-203b5a114/", affiliation: "1,2" }
@@ -21,21 +21,12 @@ affiliations:
     logo_height: 34
 paper: "https://arxiv.org/abs/2606.20077"
 # repo: "https://github.com/peterwisu/..."
-citations:
-  - label: "arXiv"
-    bibtex: |
-      @article{suharitdamrong2026hidden,
-        title   = {The Hidden Evolution of Disguised Visual Context inside the VLM},
-        author  = {Suharitdamrong, Wish and Alex, Tony and Zhu, Xiatian and Awais, Muhammad and Atito, Sara},
-        journal = {arXiv preprint arXiv:2606.20077},
-        year    = {2026}
-      }
 references:
   - text: "Liu, H., Li, C., Wu, Q., Lee, Y. J. <em>Visual Instruction Tuning</em>. NeurIPS, 2023."
     href: "https://arxiv.org/abs/2304.08485"
   - text: "Alayrac, J.-B., Donahue, J., Luc, P., et al. <em>Flamingo: a Visual Language Model for Few-Shot Learning</em>. NeurIPS, 2022."
     href: "https://arxiv.org/abs/2204.14198"
-  - text: "Alex, T., Suharitdamrong, W., Atito, S., et al. <em>PAL: Probing Audio Encoders via LLMs</em>. arXiv preprint, 2025."
+  - text: "Alex, T., Suharitdamrong, W., Atito, S., et al. <em>PAL: Probing Audio Encoders via LLMs</em>. EACL, 2027."
     href: "https://arxiv.org/abs/2506.10423"
 date: 2026-06-24
 draft: false

@@ -195,9 +195,14 @@ first on `/about`.
 ```yaml
 ---
 date: 2026-04-30
-text: "CoLA accepted at ICML 2026"
+text: "🥤 <em>CoLA: Cross-Modal Low-rank Adaptation</em> accepted at <strong>ICML 2026</strong> 🔥"
 ---
 ```
+
+`text` is rendered as HTML, so inline tags work. The house style is: a leading
+emoji, the paper title in `<em>`, the venue in `<strong>`, and an optional
+celebration emoji at the end. Because it is HTML and not markdown, `*stars*`
+and `**double stars**` will show up literally; use the tags.
 
 ## Feature flags
 
