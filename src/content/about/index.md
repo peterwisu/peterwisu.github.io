@@ -11,6 +11,7 @@ service:
   - { role: "Reviewer", venue: "AAAI 2026" }
   - { role: "Reviewer", venue: "EMNLP 2026" }
   - { role: "Reviewer", venue: "EACL 2026" }
+  - { role: "Reviewer", venue: "CVPR 2027" }
 
 cv: "/cv/wish_suharitdamrong_cv.pdf"
 social:
@@ -19,7 +20,7 @@ social:
   - { platform: "linkedin", handle: "wish-suharitdamrong", url: "https://www.linkedin.com/in/wish-suharitdamrong-534948229/" }
 contact:
   - { label: "personal",   value: "peterwisu@gmail.com",  href: "mailto:peterwisu@gmail.com" }
-  - { label: "university", value: "ws00372@surrey.ac.uk", href: "mailto:ws00372@surrey.ac.uk" }
+  - { label: "university", value: "w.suharitdamrong@surrey.ac.uk", href: "mailto:w.suharitdamrong@surrey.ac.uk" }
 ---
 Hi, I am **Wish (Peter) Suharitdamrong**.
 

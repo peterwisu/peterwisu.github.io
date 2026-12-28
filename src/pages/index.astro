@@ -48,19 +48,6 @@ const SOCIAL_LABEL: Record<string, string> = {
 
 <BaseLayout>
   <article class="prose">
-    <h1>About me</h1>
-
-    <Content />
-
-    {about.research_interests.length > 0 && (
-      <>
-        <h2>Research interests</h2>
-        <ul>
-          {about.research_interests.map((r) => <li>{r}</li>)}
-        </ul>
-      </>
-    )}
-
     {news.length > 0 && (
       <>
         <h2>News</h2>
@@ -71,6 +58,19 @@ const SOCIAL_LABEL: Record<string, string> = {
               <span set:html={n.data.text} />
             </li>
           ))}
+        </ul>
+      </>
+    )}
+
+    <h1>About me</h1>
+
+    <Content />
+
+    {about.research_interests.length > 0 && (
+      <>
+        <h2>Research interests</h2>
+        <ul>
+          {about.research_interests.map((r) => <li>{r}</li>)}
         </ul>
       </>
     )}

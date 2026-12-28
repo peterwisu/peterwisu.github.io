@@ -1,0 +1,133 @@
+{
+ "task": "coco2017_cap_val_lite",
+ "dataset": "lmms-lab/LMMs-Eval-Lite/coco2017_cap_val/lite",
+ "grid": [
+  24,
+  24
+ ],
+ "image_px": 384,
+ "layers": [
+  0,
+  1,
+  2,
+  4,
+  8,
+  16,
+  22,
+  23
+ ],
+ "top_k": 5,
+ "paradigms": [
+  {
+   "key": "inct",
+   "name": "IN-CT",
+   "model": "Qwen2.5-0.5B-Instruct"
+  },
+  {
+   "key": "lwat",
+   "name": "LW-AT",
+   "model": "Qwen2.5-0.5B-Instruct"
+  },
+  {
+   "key": "lwgc",
+   "name": "LW-GC",
+   "model": "Qwen2.5-0.5B-Instruct"
+  }
+ ],
+ "examples": [
+  {
+   "id": "ex0",
+   "doc_id": 0,
+   "image": "images/ex0.jpg",
+   "reference_captions": [
+    "A black Honda motorcycle parked in front of a garage.",
+    "A Honda motorcycle parked in a grass driveway",
+    "A black Honda motorcycle with a dark burgundy seat.",
+    "Ma motorcycle parked on the gravel in front of a garage",
+    "A motorcycle with its brake extended standing outside"
+   ],
+   "paper_patches": [
+    {
+     "label": "A",
+     "row": 13,
+     "col": 10
+    },
+    {
+     "label": "B",
+     "row": 10,
+     "col": 15
+    }
+   ],
+   "lens": {
+    "inct": "lens/ex0_inct.json",
+    "lwat": "lens/ex0_lwat.json",
+    "lwgc": "lens/ex0_lwgc.json"
+   }
+  },
+  {
+   "id": "ex4",
+   "doc_id": 4,
+   "image": "images/ex4.jpg",
+   "reference_captions": [
+    "A baseball player preparing to throw a pitch during a game.",
+    "A man that is standing in the dirt with a glove.",
+    "A baseball player lunges and reaches back with the ball.",
+    "A baseball player pitching a baseball on top of a field.",
+    "A man in a Rays uniform is throwing a baseball"
+   ],
+   "paper_patches": [
+    {
+     "label": "A",
+     "row": 8,
+     "col": 16
+    },
+    {
+     "label": "B",
+     "row": 15,
+     "col": 11
+    }
+   ],
+   "lens": {
+    "inct": "lens/ex4_inct.json",
+    "lwat": "lens/ex4_lwat.json",
+    "lwgc": "lens/ex4_lwgc.json"
+   }
+  },
+  {
+   "id": "ex3",
+   "doc_id": 3,
+   "image": "images/ex3.jpg",
+   "reference_captions": [
+    "A bunch of sheep make their way through the crowded city street.",
+    "A herd of sheep that are walking through a large group of people.",
+    "A herd of sheep traveling down a city street.",
+    "sheep running through town all together in a crowd",
+    "On a narrow street people are taking pictures of sheep."
+   ],
+   "paper_patches": [],
+   "lens": {
+    "inct": "lens/ex3_inct.json",
+    "lwat": "lens/ex3_lwat.json",
+    "lwgc": "lens/ex3_lwgc.json"
+   }
+  },
+  {
+   "id": "ex5",
+   "doc_id": 5,
+   "image": "images/ex5.jpg",
+   "reference_captions": [
+    "A cute little blond girl sitting next to a pizza.",
+    "The young girl smiles brightly with a plate of pizza.",
+    "A girl sitting on a chair in front of a pepperoni pizza.",
+    "A smiling girl has a small plate of pizza.",
+    "A little girl grins at her plate of pizza."
+   ],
+   "paper_patches": [],
+   "lens": {
+    "inct": "lens/ex5_inct.json",
+    "lwat": "lens/ex5_lwat.json",
+    "lwgc": "lens/ex5_lwgc.json"
+   }
+  }
+ ]
+}

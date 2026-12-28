@@ -1,0 +1,803 @@
+{
+ "source": "lmms-eval results: <sweep>/<window>/**/*_results.json vs the baseline eval (as iclr_plot/freq_filter_preprint.py)",
+ "windows": [
+  {
+   "key": "gearly_c0.9",
+   "name": "Early",
+   "color": "#185FA5",
+   "quarter": 0
+  },
+  {
+   "key": "gearly-mid_c0.9",
+   "name": "Early-Mid",
+   "color": "#D85A30",
+   "quarter": 1
+  },
+  {
+   "key": "glate-mid_c0.9",
+   "name": "Late-Mid",
+   "color": "#1D9E75",
+   "quarter": 2
+  },
+  {
+   "key": "glate_c0.9",
+   "name": "Late",
+   "color": "#7F77DD",
+   "quarter": 3
+  }
+ ],
+ "n_layers": {
+  "Qwen 0.5B": 24,
+  "Qwen 3B": 36,
+  "Qwen 7B": 28
+ },
+ "groups": [
+  "OCR & Chart",
+  "Vision-Centric & General Knowledge"
+ ],
+ "models": [
+  {
+   "arch": "IN-CT",
+   "backbone": "Qwen 0.5B",
+   "benches": [
+    "ai2d",
+    "chartqa",
+    "cv_bench_2d",
+    "cv_bench_3d",
+    "docvqa_val",
+    "gqa",
+    "mmbench_en_dev",
+    "mmmu_val",
+    "ocrbench",
+    "realworldqa",
+    "scienceqa_img",
+    "seedbench",
+    "textvqa_val"
+   ],
+   "delta": {
+    "gearly_c0.9": [
+     -0.2591,
+     -1.32,
+     0.1391,
+     -1.9167,
+     -0.4772,
+     0.0716,
+     -0.0859,
+     -1.667,
+     -0.9,
+     -0.7843,
+     -0.2975,
+     -0.2038,
+     0.514
+    ],
+    "gearly-mid_c0.9": [
+     -0.4858,
+     -2.92,
+     1.5299,
+     -2.3333,
+     -1.4582,
+     -0.3339,
+     -1.3746,
+     -1.889,
+     -2.1,
+     -1.1765,
+     0.942,
+     -0.808,
+     -1.176
+    ],
+    "glate-mid_c0.9": [
+     0.0,
+     -1.6,
+     0.0,
+     0.1667,
+     -1.5897,
+     -0.159,
+     0.3436,
+     -1.111,
+     -2.2,
+     -0.6536,
+     0.0992,
+     -0.1475,
+     -1.296
+    ],
+    "glate_c0.9": [
+     0.0648,
+     -0.2,
+     -0.4868,
+     -0.8333,
+     -0.1418,
+     -0.0239,
+     -0.0859,
+     -1.667,
+     -0.4,
+     0.1307,
+     -0.0992,
+     -0.4497,
+     1.074
+    ]
+   },
+   "mean": {
+    "OCR & Chart": {
+     "gearly_c0.9": -0.5458,
+     "gearly-mid_c0.9": -1.9135,
+     "glate-mid_c0.9": -1.6714,
+     "glate_c0.9": 0.083
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": -0.5559,
+     "gearly-mid_c0.9": -0.6588,
+     "glate-mid_c0.9": -0.1624,
+     "glate_c0.9": -0.3834
+    }
+   },
+   "std": {
+    "OCR & Chart": {
+     "gearly_c0.9": 0.6806,
+     "gearly-mid_c0.9": 0.6706,
+     "glate-mid_c0.9": 0.3287,
+     "glate_c0.9": 0.5801
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": 0.7083,
+     "gearly-mid_c0.9": 1.1836,
+     "glate-mid_c0.9": 0.4252,
+     "glate_c0.9": 0.5405
+    }
+   }
+  },
+  {
+   "arch": "LW-AT",
+   "backbone": "Qwen 0.5B",
+   "benches": [
+    "ai2d",
+    "chartqa",
+    "cv_bench_2d",
+    "cv_bench_3d",
+    "docvqa_val",
+    "gqa",
+    "mmbench_en_dev",
+    "mmmu_val",
+    "ocrbench",
+    "realworldqa",
+    "scienceqa_img",
+    "seedbench",
+    "textvqa_val"
+   ],
+   "delta": {
+    "gearly_c0.9": [
+     -0.3562,
+     -0.28,
+     -2.4339,
+     1.0,
+     0.0443,
+     -0.1113,
+     0.0859,
+     1.556,
+     0.0,
+     -0.1307,
+     -0.3471,
+     0.1335,
+     -0.438
+    ],
+    "gearly-mid_c0.9": [
+     -1.0039,
+     -0.4,
+     -0.904,
+     1.0,
+     -0.2018,
+     -0.2544,
+     -0.2577,
+     -1.222,
+     0.4,
+     0.5229,
+     0.1487,
+     0.2038,
+     -0.418
+    ],
+    "glate-mid_c0.9": [
+     -0.2915,
+     0.28,
+     -0.4172,
+     1.5833,
+     -0.3685,
+     -0.1272,
+     -0.0859,
+     0.444,
+     -0.1,
+     0.6536,
+     0.0,
+     0.4637,
+     0.11
+    ],
+    "glate_c0.9": [
+     -0.1943,
+     -0.16,
+     0.1391,
+     2.3333,
+     0.1502,
+     -0.0318,
+     0.0859,
+     0.111,
+     -0.1,
+     0.5229,
+     0.0,
+     0.2178,
+     0.266
+    ]
+   },
+   "mean": {
+    "OCR & Chart": {
+     "gearly_c0.9": -0.1684,
+     "gearly-mid_c0.9": -0.1549,
+     "glate-mid_c0.9": -0.0196,
+     "glate_c0.9": 0.039
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": -0.0671,
+     "gearly-mid_c0.9": -0.1963,
+     "glate-mid_c0.9": 0.247,
+     "glate_c0.9": 0.3538
+    }
+   },
+   "std": {
+    "OCR & Chart": {
+     "gearly_c0.9": 0.1992,
+     "gearly-mid_c0.9": 0.3314,
+     "glate-mid_c0.9": 0.2423,
+     "glate_c0.9": 0.1752
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": 1.0332,
+     "gearly-mid_c0.9": 0.7024,
+     "glate-mid_c0.9": 0.585,
+     "glate_c0.9": 0.7239
+    }
+   }
+  },
+  {
+   "arch": "LW-GC",
+   "backbone": "Qwen 0.5B",
+   "benches": [
+    "ai2d",
+    "chartqa",
+    "cv_bench_2d",
+    "cv_bench_3d",
+    "docvqa_val",
+    "gqa",
+    "mmbench_en_dev",
+    "mmmu_val",
+    "ocrbench",
+    "realworldqa",
+    "scienceqa_img",
+    "seedbench",
+    "textvqa_val"
+   ],
+   "delta": {
+    "gearly_c0.9": [
+     -0.2915,
+     0.04,
+     1.1127,
+     0.0833,
+     0.0114,
+     -0.0954,
+     -0.6873,
+     2.0,
+     0.0,
+     0.5229,
+     0.0496,
+     -0.7518,
+     0.186
+    ],
+    "gearly-mid_c0.9": [
+     -0.0972,
+     0.08,
+     -1.4604,
+     0.9167,
+     -0.0282,
+     -0.0239,
+     -0.1718,
+     1.889,
+     0.1,
+     0.2614,
+     0.1487,
+     -0.6604,
+     -0.258
+    ],
+    "glate-mid_c0.9": [
+     -0.1619,
+     0.16,
+     -0.6259,
+     0.5833,
+     0.019,
+     -0.0318,
+     -0.1718,
+     3.111,
+     0.1,
+     0.3922,
+     0.1487,
+     -0.4707,
+     -0.336
+    ],
+    "glate_c0.9": [
+     -0.1619,
+     0.04,
+     -0.4172,
+     -0.25,
+     -0.0065,
+     -0.1113,
+     -0.2577,
+     3.111,
+     0.1,
+     0.5229,
+     0.0496,
+     -0.4848,
+     0.344
+    ]
+   },
+   "mean": {
+    "OCR & Chart": {
+     "gearly_c0.9": 0.0594,
+     "gearly-mid_c0.9": -0.0265,
+     "glate-mid_c0.9": -0.0142,
+     "glate_c0.9": 0.1194
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": 0.2158,
+     "gearly-mid_c0.9": 0.0891,
+     "glate-mid_c0.9": 0.3081,
+     "glate_c0.9": 0.2223
+    }
+   },
+   "std": {
+    "OCR & Chart": {
+     "gearly_c0.9": 0.0746,
+     "gearly-mid_c0.9": 0.1422,
+     "glate-mid_c0.9": 0.1924,
+     "glate_c0.9": 0.1351
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": 0.8322,
+     "gearly-mid_c0.9": 0.8842,
+     "glate-mid_c0.9": 1.0546,
+     "glate_c0.9": 1.0586
+    }
+   }
+  },
+  {
+   "arch": "IN-CT",
+   "backbone": "Qwen 3B",
+   "benches": [
+    "ai2d",
+    "chartqa",
+    "cv_bench_2d",
+    "cv_bench_3d",
+    "docvqa_val",
+    "gqa",
+    "mmbench_en_dev",
+    "mmmu_val",
+    "ocrbench",
+    "realworldqa",
+    "scienceqa_img",
+    "seedbench",
+    "textvqa_val"
+   ],
+   "delta": {
+    "gearly_c0.9": [
+     0.2915,
+     -0.92,
+     -2.7121,
+     3.1667,
+     -0.6461,
+     0.0318,
+     0.0859,
+     -0.333,
+     0.0,
+     0.6536,
+     0.1487,
+     0.1475,
+     0.096
+    ],
+    "gearly-mid_c0.9": [
+     -1.0687,
+     -1.92,
+     -2.9207,
+     -1.0,
+     -1.9837,
+     -0.0318,
+     -0.0859,
+     1.0,
+     -1.1,
+     0.1307,
+     -0.7437,
+     -0.808,
+     -0.144
+    ],
+    "glate-mid_c0.9": [
+     -1.1334,
+     -3.28,
+     -2.7816,
+     -1.6667,
+     -2.155,
+     -0.3816,
+     0.0,
+     -1.0,
+     -0.6,
+     0.0,
+     -0.2975,
+     -0.4707,
+     -0.308
+    ],
+    "glate_c0.9": [
+     -0.0648,
+     -0.32,
+     -2.2253,
+     1.9167,
+     -0.7462,
+     -0.1113,
+     0.0,
+     -0.666,
+     0.1,
+     0.5229,
+     -0.0496,
+     -0.2108,
+     0.234
+    ]
+   },
+   "mean": {
+    "OCR & Chart": {
+     "gearly_c0.9": -0.3675,
+     "gearly-mid_c0.9": -1.2869,
+     "glate-mid_c0.9": -1.5858,
+     "glate_c0.9": -0.183
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": 0.1645,
+     "gearly-mid_c0.9": -0.6142,
+     "glate-mid_c0.9": -0.8591,
+     "glate_c0.9": -0.0987
+    }
+   },
+   "std": {
+    "OCR & Chart": {
+     "gearly_c0.9": 0.428,
+     "gearly-mid_c0.9": 0.7462,
+     "glate-mid_c0.9": 1.204,
+     "glate_c0.9": 0.384
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": 1.4069,
+     "gearly-mid_c0.9": 1.0279,
+     "glate-mid_c0.9": 0.8572,
+     "glate_c0.9": 1.0175
+    }
+   }
+  },
+  {
+   "arch": "LW-AT",
+   "backbone": "Qwen 3B",
+   "benches": [
+    "ai2d",
+    "chartqa",
+    "cv_bench_2d",
+    "cv_bench_3d",
+    "docvqa_val",
+    "gqa",
+    "mmbench_en_dev",
+    "mmmu_val",
+    "ocrbench",
+    "realworldqa",
+    "scienceqa_img",
+    "seedbench",
+    "textvqa_val"
+   ],
+   "delta": {
+    "gearly_c0.9": [
+     0.0324,
+     -0.04,
+     0.6954,
+     -2.5833,
+     -0.1726,
+     -0.008,
+     0.0,
+     -0.555,
+     0.0,
+     0.7843,
+     0.0,
+     0.1897,
+     -0.352
+    ],
+    "gearly-mid_c0.9": [
+     -0.4858,
+     -0.04,
+     0.3477,
+     -2.4167,
+     -0.1728,
+     -0.167,
+     -0.4296,
+     0.333,
+     -0.4,
+     0.915,
+     -1.0907,
+     -0.6253,
+     -0.294
+    ],
+    "glate-mid_c0.9": [
+     -0.2267,
+     -0.8,
+     -0.0695,
+     -4.8333,
+     -0.0415,
+     0.008,
+     0.1718,
+     1.667,
+     -0.3,
+     0.7843,
+     -0.2975,
+     0.0,
+     -0.29
+    ],
+    "glate_c0.9": [
+     -0.0972,
+     -1.52,
+     0.0,
+     -3.5,
+     -1.3004,
+     -0.0159,
+     0.0,
+     -1.0,
+     -0.7,
+     0.7843,
+     0.1983,
+     -0.0141,
+     -0.058
+    ]
+   },
+   "mean": {
+    "OCR & Chart": {
+     "gearly_c0.9": -0.1411,
+     "gearly-mid_c0.9": -0.2267,
+     "glate-mid_c0.9": -0.3579,
+     "glate_c0.9": -0.8946
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": -0.1605,
+     "gearly-mid_c0.9": -0.4021,
+     "glate-mid_c0.9": -0.3107,
+     "glate_c0.9": -0.4049
+    }
+   },
+   "std": {
+    "OCR & Chart": {
+     "gearly_c0.9": 0.1375,
+     "gearly-mid_c0.9": 0.1345,
+     "glate-mid_c0.9": 0.2755,
+     "glate_c0.9": 0.5687
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": 0.936,
+     "gearly-mid_c0.9": 0.9118,
+     "glate-mid_c0.9": 1.7017,
+     "glate_c0.9": 1.1756
+    }
+   }
+  },
+  {
+   "arch": "IN-CT",
+   "backbone": "Qwen 7B",
+   "benches": [
+    "ai2d",
+    "chartqa",
+    "cv_bench_2d",
+    "cv_bench_3d",
+    "docvqa_val",
+    "gqa",
+    "mmbench_en_dev",
+    "mmmu_val",
+    "ocrbench",
+    "realworldqa",
+    "scienceqa_img",
+    "seedbench",
+    "textvqa_val"
+   ],
+   "delta": {
+    "gearly_c0.9": [
+     -0.6153,
+     -1.36,
+     0.0695,
+     -2.3333,
+     -1.4212,
+     0.0159,
+     0.3436,
+     0.111,
+     0.1,
+     0.3922,
+     -0.0496,
+     -0.4988,
+     -0.912
+    ],
+    "gearly-mid_c0.9": [
+     -1.1982,
+     -3.76,
+     -0.8345,
+     -0.8333,
+     -2.6604,
+     -0.5327,
+     -1.8041,
+     -0.777,
+     -2.5,
+     -0.5229,
+     -1.6361,
+     -1.2295,
+     -1.402
+    ],
+    "glate-mid_c0.9": [
+     -1.6192,
+     -3.52,
+     -1.7385,
+     -1.6667,
+     -2.8726,
+     -0.5247,
+     -1.4605,
+     3.111,
+     -2.0,
+     -0.2614,
+     -1.5369,
+     -1.1804,
+     -2.056
+    ],
+    "glate_c0.9": [
+     0.0,
+     -0.52,
+     1.1127,
+     0.75,
+     -0.8419,
+     -0.0795,
+     0.0859,
+     0.556,
+     -0.9,
+     0.5229,
+     0.0496,
+     -0.26,
+     -0.276
+    ]
+   },
+   "mean": {
+    "OCR & Chart": {
+     "gearly_c0.9": -0.8983,
+     "gearly-mid_c0.9": -2.5806,
+     "glate-mid_c0.9": -2.6122,
+     "glate_c0.9": -0.6345
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": -0.285,
+     "gearly-mid_c0.9": -1.0409,
+     "glate-mid_c0.9": -0.7641,
+     "glate_c0.9": 0.3042
+    }
+   },
+   "std": {
+    "OCR & Chart": {
+     "gearly_c0.9": 0.609,
+     "gearly-mid_c0.9": 0.8356,
+     "glate-mid_c0.9": 0.6277,
+     "glate_c0.9": 0.2526
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": 0.7911,
+     "gearly-mid_c0.9": 0.4319,
+     "glate-mid_c0.9": 1.4559,
+     "glate_c0.9": 0.4261
+    }
+   }
+  },
+  {
+   "arch": "LW-AT",
+   "backbone": "Qwen 7B",
+   "benches": [
+    "ai2d",
+    "chartqa",
+    "cv_bench_2d",
+    "cv_bench_3d",
+    "docvqa_val",
+    "gqa",
+    "mmbench_en_dev",
+    "mmmu_val",
+    "ocrbench",
+    "realworldqa",
+    "scienceqa_img",
+    "seedbench",
+    "textvqa_val"
+   ],
+   "delta": {
+    "gearly_c0.9": [
+     0.0648,
+     -0.04,
+     -0.6954,
+     2.0,
+     -0.1349,
+     -0.0477,
+     0.0,
+     -3.0,
+     0.0,
+     0.3922,
+     0.2975,
+     0.0703,
+     -0.424
+    ],
+    "gearly-mid_c0.9": [
+     -0.1943,
+     -0.68,
+     0.6954,
+     1.0,
+     -0.8494,
+     -0.0795,
+     0.3436,
+     -0.666,
+     -0.5,
+     2.4837,
+     -0.6445,
+     -0.0773,
+     -0.794
+    ],
+    "glate-mid_c0.9": [
+     0.2267,
+     -0.36,
+     -1.3213,
+     -0.5,
+     -0.1906,
+     -0.2465,
+     0.5155,
+     -1.778,
+     -0.3,
+     0.7843,
+     -0.0496,
+     0.3864,
+     -0.01
+    ],
+    "glate_c0.9": [
+     -0.0324,
+     -1.08,
+     -0.8345,
+     0.6667,
+     -1.1604,
+     -0.1113,
+     0.3436,
+     0.0,
+     -0.8,
+     0.0,
+     -0.2479,
+     0.2178,
+     -1.234
+    ]
+   },
+   "mean": {
+    "OCR & Chart": {
+     "gearly_c0.9": -0.1497,
+     "gearly-mid_c0.9": -0.7058,
+     "glate-mid_c0.9": -0.2152,
+     "glate_c0.9": -1.0686
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": -0.1021,
+     "gearly-mid_c0.9": 0.3179,
+     "glate-mid_c0.9": -0.2203,
+     "glate_c0.9": 0.0002
+    }
+   },
+   "std": {
+    "OCR & Chart": {
+     "gearly_c0.9": 0.1658,
+     "gearly-mid_c0.9": 0.1336,
+     "glate-mid_c0.9": 0.1331,
+     "glate_c0.9": 0.1644
+    },
+    "Vision-Centric & General Knowledge": {
+     "gearly_c0.9": 1.2312,
+     "gearly-mid_c0.9": 0.9291,
+     "glate-mid_c0.9": 0.8073,
+     "glate_c0.9": 0.3918
+    }
+   }
+  }
+ ]
+}
